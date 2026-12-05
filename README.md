@@ -1,4 +1,14 @@
-# vinext-starter
+# AI Research Dashboard
+
+AI Research Dashboard is a web app for tracking a selected group of mainland Chinese stocks. It brings daily market snapshots, company disclosures, and research notes into one workspace so I can see what changed and trace it back to the source.
+
+[Live demo](https://3tulong-star.github.io/ai-research-dashboard/)
+
+## How I plan to use Grok
+
+I plan to use the Grok API to turn exchange disclosures into evidence cards for the dashboard. Each card will capture the disclosure date, the relevant excerpt, a link to the original filing, and a brief note on which research assumption the disclosure supports or challenges. I’ll start with a small set of previously reviewed filings and check whether Grok quotes them accurately, links to the right source, and flags cases where the evidence is ambiguous. The cards will go through manual review before they appear in the dashboard.
+
+## Development setup
 
 A clean full-stack starter running on
 [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
